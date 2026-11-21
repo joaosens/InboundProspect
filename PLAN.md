@@ -21,9 +21,9 @@ O objetivo final é fazer com que os leads vejam os resultados reais dos SaaS (P
 - [x] 3. Garantir suporte a Viewports dinâmicos (1080x1080 para Feed, 1080x1920 para Stories/Reels).
 
 ### Fase 2: O Cérebro (Dados e Copy)
-- [ ] 4. Criar o módulo de conexão com o banco de dados (Read-Only via porta do túnel SSH) para extrair as métricas de sucesso (ex: guias recuperadas, orçamentos gerados).
-- [ ] 5. Integrar a API de IA (Gemini/Claude) para ler esses dados brutos e cuspir a *copy* da legenda e as frases curtas que irão compor a imagem.
-- [ ] 6. Conectar a saída da IA com a injeção no template HTML (Fase 1).
+- [x] 4. Criar o módulo de conexão com o banco de dados (Read-Only via porta do túnel SSH) para extrair as métricas de sucesso (ex: guias recuperadas, orçamentos gerados).
+- [x] 5. Integrar a API de IA (Gemini/Claude) para ler esses dados brutos e cuspir a *copy* da legenda e as frases curtas que irão compor a imagem.
+- [x] 6. Conectar a saída da IA com a injeção no template HTML (Fase 1).
 
 ### Fase 3: Distribuição Automática (Meta API)
 - [ ] 7. Implementar o serviço cliente para a Meta Graph API (Instagram Content Publishing API).
