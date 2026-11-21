@@ -26,9 +26,9 @@ O objetivo final é fazer com que os leads vejam os resultados reais dos SaaS (P
 - [x] 6. Conectar a saída da IA com a injeção no template HTML (Fase 1).
 
 ### Fase 3: Distribuição Automática (Meta API)
-- [ ] 7. Implementar o serviço cliente para a Meta Graph API (Instagram Content Publishing API).
-- [ ] 8. Adicionar a lógica de upload: fazer o POST do arquivo PNG (ou URL temporária, dependendo da exigência da API) junto com a *copy* gerada.
-- [ ] 9. Montar o script final (`main.py`) pronto para ser agendado no `cron` do Linux.
+- [x] 7. Implementar o serviço cliente para a Meta Graph API (Instagram Content Publishing API).
+- [x] 8. Adicionar a lógica de upload: fazer o POST do arquivo PNG (ou URL temporária, dependendo da exigência da API) junto com a *copy* gerada.
+- [x] 9. Montar o script final (`main.py`) pronto para ser agendado no `cron` do Linux.
 
 ### 📝 Contrato de Variáveis Sugerido para o `.env`
 
