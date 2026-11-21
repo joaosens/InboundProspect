@@ -16,9 +16,9 @@ O objetivo final é fazer com que os leads vejam os resultados reais dos SaaS (P
 ## 🗺️ Passo a Passo de Execução (Roadmap do Agente)
 
 ### Fase 1: O Motor de Renderização (Templates e Playwright)
-- [ ] 1. Criar a estrutura da pasta `assets/templates/` com um arquivo base HTML estilizado com Tailwind (Tema Sens Labs: Dark mode, tipografia moderna).
-- [ ] 2. Escrever o script Python que utiliza `Playwright` (em modo *headless*) para abrir o template HTML e extrair um screenshot (PNG de alta resolução).
-- [ ] 3. Garantir suporte a Viewports dinâmicos (1080x1080 para Feed, 1080x1920 para Stories/Reels).
+- [x] 1. Criar a estrutura da pasta `assets/templates/` com um arquivo base HTML estilizado com Tailwind (Tema Sens Labs: Dark mode, tipografia moderna).
+- [x] 2. Escrever o script Python que utiliza `Playwright` (em modo *headless*) para abrir o template HTML e extrair um screenshot (PNG de alta resolução).
+- [x] 3. Garantir suporte a Viewports dinâmicos (1080x1080 para Feed, 1080x1920 para Stories/Reels).
 
 ### Fase 2: O Cérebro (Dados e Copy)
 - [ ] 4. Criar o módulo de conexão com o banco de dados (Read-Only via porta do túnel SSH) para extrair as métricas de sucesso (ex: guias recuperadas, orçamentos gerados).
